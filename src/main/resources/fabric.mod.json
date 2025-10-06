@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "lenientspawns",
+  "version": "${version}",
+
+  "name": "Lenient Spawns",
+  "description": "If a mob cant spawn on a block such as a slab, the game will attempt to use the spawn rule of the block below it (ie: stone block with a slab ontop of it is a valid spawning location)",
+  "authors": [
+    "Milkev"
+  ],
+  "contact": {
+    "homepage": "",
+    "sources": "https://github.com/milkev/LenientSpawns"
+  },
+
+  "license": "CUSTOM LICENSE",
+  "icon": "assets/lenientspawns/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.milkev.lenientspawns.common.LenientSpawns"
+    ]
+  },
+  "mixins": [
+    "LenientSpawns.Mixin.json"
+  ],
+  "accessWidener" : "lenientspawns.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric": "*",
+    "minecraft": "1.21.x"
+  },
+  "suggests": {
+  }
+}

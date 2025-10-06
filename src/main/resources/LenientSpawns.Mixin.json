@@ -1,0 +1,14 @@
+
+{
+  "required": true,
+  "package": "net.milkev.lenientspawns.common.mixins",
+  "compatibilityLevel": "JAVA_16",
+  "mixins": [
+    "LenientSpawnsMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
